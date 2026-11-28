@@ -121,6 +121,24 @@ Predicted peptides corresponding the position specificity inferred by model 2:
 | VCRLLGICL | 0.254929 | 774 |
 
 
+#### HLA-B18*01: 
+
+DT model class 1:  
+
+Position 1: H>0.09 
+
+['F', 'I', 'V', 'Y', 'M', 'W', 'C', 'S', 'N', 'Q', 'G', 'L', 'T', 'H', 'A', 'E', 'P', 'D'] 
+
+Position 2: H>0.09 and H<=0.125 
+
+['N', 'Q', 'E', 'D'] 
+
+Position 9: H>0.125 
+
+['F', 'I', 'V', 'Y', 'M', 'W', 'C', 'S', 'G', 'L', 'T', 'H', 'A', 'P'] 
+
+The DT ML and HMM model deciphers 48 peptides along the length of TP53 protein sequence. All of them follows the inferred positional specificity of amino acids. Their ranking is as per the probability sum score assigned by designed HMM based model. 
+
 #### Transition matrix for HLA-A30*1 specific antigen
 
 | AA | A | C | D | E | F | G | H | I | K | L | M | N | P | Q | R | S | T | V | W | Y |
