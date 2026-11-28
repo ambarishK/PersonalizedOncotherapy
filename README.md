@@ -20,3 +20,5 @@ Step 2.1: Count the probability of transition of amino acids and that of emittin
 
 Step 2.2: Derive synthetic peptides which follows the position specific decision rule as well as transition probability of amino acids along the length of the antigen peptides.
 
+In the context of personalized oncotherapy, the methodological development has merit to predict neoantigens of varied lengths and address the issues of genetic diversity of HLA alleles. Following the analytics as per the proposed methodology address all these varied issues and tailor-made the application for the real-time personalized oncotherapy at clinical setting.    
+
