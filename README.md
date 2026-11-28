@@ -2,4 +2,14 @@
 
 
 ### Hypothesis: 
-There is requirement of efficient computational tool to identify immunogenic neoantigens in the given tumor microenvironment. The proposed hypothesis is that position specific as well as overall physicochemical characteristics of amino acids stretch provide a basis to identify neoantigen as a target for personalized oncotherapy. The same basis can be used to optimize the affinity of antibody and T-cell towards the neoantigens.  
+There is requirement of efficient computational tool to identify immunogenic neoantigens in the given tumor microenvironment. The proposed hypothesis is that position specific as well as overall physicochemical characteristics of amino acids stretch provide a basis to identify neoantigen as a target for personalized oncotherapy. The same basis can be used to optimize the affinity of antibody and T-cell towards the neoantigens.
+
+### Methodology:  
+
+The first part of the methodological development is a computational model to infer position specific preference of amino acids across the length of the antigens. For the selected physicochemical descriptor like hydrophobicity and molecular weight, DT ML model provides a decision rule for the amino acids to occur at each position of the validated antigen class.      
+
+Step 1: Compile a set of peptides which are validated antigens. This set is treated as a positive class. Compile another set of peptides as a negative class which are not antigens. 
+
+Step 2: Assign numerical physicochemical characteristics values to amino acid at each position of the peptide. This generates feature values for each position of the peptide. If there are three physicochemical characteristics, then each position of the peptide is assigned three separate feature values.  
+
+Step 3: Train the decision tree machine learning model. 
