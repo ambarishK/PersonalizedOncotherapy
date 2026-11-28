@@ -323,6 +323,8 @@ Table : Predicted HLA-B18*01 specific antigenic 9-mer peptides along the length 
 | W | 0.130112 | 0.0 | 0.1171 | 0.1171 | 0.1171 | 0.1171 | 0.1171 | 0.1171 | 0.167286 |
 | Y | 0.130112 | 0.0 | 0.1171 | 0.1171 | 0.1171 | 0.1171 | 0.1171 | 0.1171 | 0.167286 |
 
+### Synthetic peptides
+
 The DT model produces lots of FP results for antigenic peptides. In the design of computational study the HMM model augments the DT model and mitigates false results. The current study design first order HMM model which accounts for the transition of amino acids given the occurrence of amino acids. Thus, transition matrix for antigen peptides follows first order markov rule and counts the occurence of amino acids given the presence of amino acids at previous position. Thus amino acids are considered as hidden states and their transition is counted across the entire antigen dataset to build transition matrix. 
 
 The DT model provides decision boundary which infers the positional conservation of amino acids. Each distinct position is the observed state in the HMM computational model.   The probability of hidden state to emit the observed state is computed to build emission probability matrix.  
