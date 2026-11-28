@@ -64,8 +64,6 @@ In the context of personalized oncotherapy, the methodological development has m
 | *Positional decision boundary for pos3 and pos9* | *Positional decision boundary for pos2 and pos3* |
 
 
-![DT model](https://github.com/ambarishK/PersonalizedOncotherapy/blob/main/HLAA301DTmodel1.png) ![DT model](https://github.com/ambarishK/PersonalizedOncotherapy/blob/main/HLAa301DTmodel.png)
-
 Class1 DT model 1: 
 
 Position 3<=0.09 R K 
@@ -82,6 +80,7 @@ Position9>0.865 I V L
 Predicted peptides corresponding the position specificity inferred by model 2: 
 
 
+#### Transition matrix for HLA-A30*1 specific antigen
 
 | AA | A | C | D | E | F | G | H | I | K | L | M | N | P | Q | R | S | T | V | W | Y |
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
