@@ -92,6 +92,34 @@ Predicted peptides corresponding the position specificity inferred by model 2:
 | DRRTEEENL | 0.417173 | 280 |
 
 
+**Table 02: Peptides from EGFR for HLA-A30*1.**
+
+| Peptide | ProbSumScore | Sequence length position |
+| :--- | ---: | ---: |
+| GERLPQPPI | 0.605465 | 930 |
+| VPKRPAGSV | 0.593839 | 1097 |
+| DSRPKFREL | 0.533589 | 956 |
+| SPKANKEIL | 0.522489 | 752 |
+| CVKTCPAGV | 0.509524 | 591 |
+| ANKTGLKEL | 0.483712 | 127 |
+| QERELVEPL | 0.471684 | 684 |
+| TCKDTCPPL | 0.467824 | 259 |
+| MARDPQRYL | 0.465840 | 971 |
+| TVKEITGFL | 0.463365 | 397 |
+| VKKCPRNYV | 0.437529 | 292 |
+| RPKFRELII | 0.433453 | 958 |
+| HVKITDFGL | 0.433165 | 850 |
+| VERIPLENL | 0.413859 | 96 |
+| VRKRTLRRL | 0.408309 | 674 |
+| GPRESDCLV | 0.408063 | 242 |
+| RKRTLRRLL | 0.401724 | 675 |
+| TGRGPDNCI | 0.394745 | 572 |
+| YVREHKDNI | 0.375925 | 801 |
+| PMRNLQEIL | 0.348932 | 136 |
+| DRRLVHRDL | 0.337583 | 830 |
+| PCRKVCNGI | 0.329884 | 332 |
+| VCRLLGICL | 0.254929 | 774 |
+
 
 #### Transition matrix for HLA-A30*1 specific antigen
 
