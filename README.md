@@ -193,6 +193,8 @@ The DT ML and HMM model deciphers 48 peptides along the length of TP53 protein s
 | CNSSCMGGM | 0.379666 | 238 |
 | YNYMCNSSC | 0.357950 | 234 |
 
+Table : Predicted HLA-B18*01 specific antigenic 9-mer peptides along the length of TP53 protein sequence. 
+
 
 #### Transition matrix for HLA-A30*1 specific antigen
 
