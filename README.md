@@ -8,8 +8,15 @@ There is requirement of efficient computational tool to identify immunogenic neo
 
 The first part of the methodological development is a computational model to infer position specific preference of amino acids across the length of the antigens. For the selected physicochemical descriptor like hydrophobicity and molecular weight, DT ML model provides a decision rule for the amino acids to occur at each position of the validated antigen class.      
 
-Step 1: Compile a set of peptides which are validated antigens. This set is treated as a positive class. Compile another set of peptides as a negative class which are not antigens. 
+Step 1.1: Compile a set of peptides which are validated antigens. This set is treated as a positive class. Compile another set of peptides as a negative class which are not antigens. 
 
-Step 2: Assign numerical physicochemical characteristics values to amino acid at each position of the peptide. This generates feature values for each position of the peptide. If there are three physicochemical characteristics, then each position of the peptide is assigned three separate feature values.  
+Step 1.2: Assign numerical physicochemical characteristics values to amino acid at each position of the peptide. This generates feature values for each position of the peptide. If there are three physicochemical characteristics, then each position of the peptide is assigned three separate feature values.  
 
-Step 3: Train the decision tree machine learning model. 
+Step 1.3: Train the decision tree machine learning model. 
+
+The second part of the methodological development is to design HMM computational model. 
+
+Step 2.1: Count the probability of transition of amino acids and that of emitting to positional states in the class 1 antigen dataset.   
+
+Step 2.2: Derive synthetic peptides which follows the position specific decision rule as well as transition probability of amino acids along the length of the antigen peptides.
+
