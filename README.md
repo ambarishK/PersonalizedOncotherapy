@@ -123,6 +123,8 @@ Predicted peptides corresponding the position specificity inferred by model 2:
 
 #### HLA-B18*01: 
 
+ ![DT model](https://github.com/ambarishK/PersonalizedOncotherapy/blob/main/HLA-B1801DTmodel.png)
+
 DT model class 1:  
 
 Position 1: H>0.09 
