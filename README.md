@@ -141,6 +141,59 @@ Position 9: H>0.125
 
 The DT ML and HMM model deciphers 48 peptides along the length of TP53 protein sequence. All of them follows the inferred positional specificity of amino acids. Their ranking is as per the probability sum score assigned by designed HMM based model. 
 
+
+| Peptide | ProbSumScore | Sequence Length Position |
+| :--- | ---: | ---: |
+| TEDPGPDEA | 1.237717 | 55 |
+| VEPPLSQET | 1.224904 | 10 |
+| NEALELKDA | 1.200384 | 345 |
+| LEDSSGNLL | 1.198793 | 257 |
+| PENNVLSPL | 1.176281 | 27 |
+| GEPHHELPP | 1.171075 | 293 |
+| IEQWFTEDP | 1.160066 | 50 |
+| VEGNLRVEY | 1.153976 | 197 |
+| MEEPQSDPS | 1.151768 | 1 |
+| PEVGSDCTT | 1.067382 | 223 |
+| EEPQSDPSV | 1.055945 | 2 |
+| PEAAPPVAP | 1.055823 | 67 |
+| DEAPRMPEA | 1.053602 | 61 |
+| VEYLDDRNT | 1.050021 | 203 |
+| LELKDAQAG | 1.033239 | 348 |
+| EEENLRKKG | 1.008458 | 285 |
+| HERCSDSDG | 0.968532 | 179 |
+| FEVRVCACP | 0.941184 | 270 |
+| TEVVRRCPH | 0.927036 | 170 |
+| PQSDPSVEP | 0.719170 | 4 |
+| SDPSVEPPL | 0.717704 | 6 |
+| PDDIEQWFT | 0.717208 | 47 |
+| PQHLIRVEG | 0.709416 | 191 |
+| SQETFSDLW | 0.701618 | 15 |
+| EQWFTEDPG | 0.651812 | 51 |
+| ENNVLSPLP | 0.630027 | 28 |
+| VQLWVDSTP | 0.624453 | 143 |
+| EDPGPDEAP | 0.619746 | 56 |
+| NNVLSPLPS | 0.602631 | 29 |
+| EDSSGNLLG | 0.587373 | 258 |
+| AQAGKEPGG | 0.580253 | 353 |
+| SDSDGLAPP | 0.564989 | 183 |
+| SQAMDDLML | 0.564159 | 37 |
+| VDSTPPPGT | 0.549086 | 147 |
+| CQLAKTCPV | 0.544666 | 135 |
+| GNLLGRNSF | 0.540725 | 262 |
+| SDGLAPPQH | 0.523602 | 185 |
+| NNTSSSPQP | 0.519725 | 310 |
+| LQIRGRERF | 0.514397 | 330 |
+| LDDRNTFRH | 0.507238 | 206 |
+| ENLRKKGEP | 0.497628 | 287 |
+| YQGSYGFRL | 0.489537 | 103 |
+| MNRRPILTI | 0.485356 | 246 |
+| SQKTYQGSY | 0.452463 | 99 |
+| DDRNTFRHS | 0.426299 | 207 |
+| LNKMFCQLA | 0.407528 | 130 |
+| CNSSCMGGM | 0.379666 | 238 |
+| YNYMCNSSC | 0.357950 | 234 |
+
+
 #### Transition matrix for HLA-A30*1 specific antigen
 
 | AA | A | C | D | E | F | G | H | I | K | L | M | N | P | Q | R | S | T | V | W | Y |
