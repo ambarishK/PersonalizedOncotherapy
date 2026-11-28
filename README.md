@@ -138,6 +138,46 @@ Predicted peptides corresponding the position specificity inferred by model 2:
 | VCRLLGICL | 0.254929 | 774 |
 
 
+### EGFR Peptide Scores & NetMHCpan Prediction Results (`HLA-A*30:01`)
+
+| Pos | MHC | Peptide | ProbSumScore | Sequence length position | Score_EL | %Rank_EL | BindLevel |
+| :---: | :--- | :--- | ---: | ---: | ---: | ---: | :--- |
+| 1 | HLA-A*30:01 | GERLPQPPI | 0.605465 | 930 | 0.002080 | 26.596 | |
+| 2 | HLA-A*30:01 | VPKRPAGSV | 0.593839 | 1097 | 0.001159 | 33.716 | |
+| 3 | HLA-A*30:01 | DSRPKFREL | 0.533589 | 956 | 0.039343 | 4.979 | |
+| 4 | HLA-A*30:01 | SPKANKEIL | 0.522489 | 752 | 0.001617 | 29.582 | |
+| 5 | HLA-A*30:01 | CVKTCPAGV | 0.509524 | 591 | 0.003408 | 21.318 | |
+| 6 | HLA-A*30:01 | ANKTGLKEL | 0.483712 | 127 | 0.042455 | 4.717 | |
+| 7 | HLA-A*30:01 | QERELVEPL | 0.471684 | 684 | 0.000694 | 40.623 | |
+| 8 | HLA-A*30:01 | TCKDTCPPL | 0.467824 | 259 | 0.002320 | 25.401 | |
+| 9 | HLA-A*30:01 | MARDPQRYL | 0.465840 | 971 | 0.388901 | 0.375 | `<= SB` |
+| 10 | HLA-A*30:01 | TVKEITGFL | 0.463365 | 397 | 0.201484 | 1.103 | `<= WB` |
+| 11 | HLA-A*30:01 | VKKCPRNYV | 0.437529 | 292 | 0.012932 | 10.547 | |
+| 12 | HLA-A*30:01 | RPKFRELII | 0.433453 | 958 | 0.004987 | 17.738 | |
+| 13 | HLA-A*30:01 | HVKITDFGL | 0.433165 | 850 | 0.099854 | 2.350 | `<= WB` |
+| 14 | HLA-A*30:01 | VERIPLENL | 0.413859 | 96 | 0.001798 | 28.250 | |
+| 15 | HLA-A*30:01 | VRKRTLRRL | 0.408309 | 674 | 0.008344 | 13.510 | |
+| 16 | HLA-A*30:01 | GPRESDCLV | 0.408063 | 242 | 0.000184 | 60.192 | |
+| 17 | HLA-A*30:01 | RKRTLRRLL | 0.401724 | 675 | 0.010750 | 11.746 | |
+| 18 | HLA-A*30:01 | TGRGPDNCI | 0.394745 | 572 | 0.002088 | 26.558 | |
+| 19 | HLA-A*30:01 | YVREHKDNI | 0.375925 | 801 | 0.112547 | 2.085 | `<= WB` |
+| 20 | HLA-A*30:01 | PMRNLQEIL | 0.348932 | 136 | 0.001032 | 35.205 | |
+| 21 | HLA-A*30:01 | DRRLVHRDL | 0.337583 | 830 | 0.001079 | 34.634 | |
+| 22 | HLA-A*30:01 | PCRKVCNGI | 0.329884 | 332 | 0.000022 | 86.514 | |
+| 23 | HLA-A*30:01 | VCRLLGICL | 0.254929 | 774 | 0.000982 | 35.855 | |
+
+*Summary: Number of strong binders: 1 (`<= SB`) | Number of weak binders: 3 (`<= WB`) | Number of peptides: 23*
+
+![NetMHCpan EGFR HLA-A*30:01 Prediction Output](images/egfr_hla_a3001_predictions.png)
+
+
+
+
+
+
+
+
+
 #### HLA-B18*01: 
 
  ![DT model](https://github.com/ambarishK/PersonalizedOncotherapy/blob/main/HLA-B1801DTmodel.png)
