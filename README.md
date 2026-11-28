@@ -79,6 +79,19 @@ Position9>0.865 I V L
 
 Predicted peptides corresponding the position specificity inferred by model 2: 
 
+**Table 01: Peptides from TP53 for HLA-A30*1.**
+
+| Peptide | ProbSumScore | Sequence length position |
+| :--- | ---: | ---: |
+| GSRAHSSHL | 0.504616 | 360 |
+| LAKTCPVQL | 0.487551 | 136 |
+| NRRPILTII | 0.450588 | 246 |
+| MNRRPILTI | 0.447353 | 245 |
+| GTRVRAMAI | 0.436219 | 153 |
+| MFRELNEAL | 0.426334 | 339 |
+| DRRTEEENL | 0.417173 | 280 |
+
+
 
 #### Transition matrix for HLA-A30*1 specific antigen
 
