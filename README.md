@@ -196,6 +196,32 @@ The DT ML and HMM model deciphers 48 peptides along the length of TP53 protein s
 Table : Predicted HLA-B18*01 specific antigenic 9-mer peptides along the length of TP53 protein sequence. 
 
 
+| Peptide | ProbSumScore | Sequence Length Position |
+| :--- | ---: | ---: |
+| EEKEYHAEG | 1.205419 | 865 |
+| PENRTDLHA | 1.078862 | 411 |
+| DEAYVMASV | 1.041553 | 761 |
+| GERLPQPPI | 1.021164 | 930 |
+| DERMHLPSP | 0.976189 | 984 |
+| LEGCPTNGP | 0.968667 | 633 |
+| GNPEYLNTV | 0.693564 | 1134 |
+| VQLITQLMP | 0.624039 | 786 |
+| ENAEYLRVA | 0.618193 | 1193 |
+| MNYLEDRRL | 0.608394 | 825 |
+| GDERMHLPS | 0.586248 | 983 |
+| MDVNPEGKY | 0.573753 | 277 |
+| QQGFFSSPS | 0.542470 | 1020 |
+| MDFQNHLGS | 0.534406 | 178 |
+| ENSECIQCH | 0.511813 | 551 |
+| LQRYSSDPT | 0.510670 | 1066 |
+| CQKLTKIIC | 0.492430 | 207 |
+| TNGPKIPSI | 0.447580 | 638 |
+| NQCAAGCTG | 0.443113 | 234 |
+| PDNCIQCAH | 0.430707 | 576 |
+| CQKCDPSCP | 0.394333 | 187 |
+
+Table : Predicted HLA-B18*01 specific antigenic 9-mer peptides along the length of EGFR protein sequence. 
+
 #### Transition matrix for HLA-A30*1 specific antigen
 
 | AA | A | C | D | E | F | G | H | I | K | L | M | N | P | Q | R | S | T | V | W | Y |
