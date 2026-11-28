@@ -57,7 +57,7 @@ In the context of personalized oncotherapy, the methodological development has m
 
 #### HLA-A30*1: 
 
-![DT model](images/diagram.png)
+![DT model](https://github.com/ambarishK/PersonalizedOncotherapy/blob/main/HLAa301DTmodel.png)
 
 Class1 DT model 1: 
 
