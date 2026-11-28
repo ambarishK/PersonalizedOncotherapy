@@ -57,6 +57,13 @@ In the context of personalized oncotherapy, the methodological development has m
 
 #### HLA-A30*1: 
 
+
+| Figure 1 | Figure 2 |
+| :---: | :---: |
+| ![First Image](https://github.com/ambarishK/PersonalizedOncotherapy/blob/main/HLAa301DTmodel.png) | ![Second Image](https://github.com/ambarishK/PersonalizedOncotherapy/blob/main/HLAA301DTmodel1.png) |
+| *Positional decision boundary for pos3 and pos9* | *Positional decision boundary for pos2 and pos3* |
+
+
 ![DT model](https://github.com/ambarishK/PersonalizedOncotherapy/blob/main/HLAA301DTmodel1.png) ![DT model](https://github.com/ambarishK/PersonalizedOncotherapy/blob/main/HLAa301DTmodel.png)
 
 Class1 DT model 1: 
