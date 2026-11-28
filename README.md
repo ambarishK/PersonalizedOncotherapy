@@ -22,3 +22,6 @@ Step 2.2: Derive synthetic peptides which follows the position specific decision
 
 In the context of personalized oncotherapy, the methodological development has merit to predict neoantigens of varied lengths and address the issues of genetic diversity of HLA alleles. Following the analytics as per the proposed methodology address all these varied issues and tailor-made the application for the real-time personalized oncotherapy at clinical setting.    
 
+### Materials:
+1. HLA-B18*1 antigen for lung cancer
+2. HLA-A30*1 antigen for lung cancer
