@@ -91,6 +91,23 @@ Predicted peptides corresponding the position specificity inferred by model 2:
 | MFRELNEAL | 0.426334 | 339 |
 | DRRTEEENL | 0.417173 | 280 |
 
+### TP53 Peptide Scores & NetMHCpan Prediction Results (`HLA-A*30:01`)
+
+| Pos | MHC | Peptide | ProbSumScore | Sequence length position | Score_EL | %Rank_EL | BindLevel |
+| :---: | :--- | :--- | ---: | ---: | ---: | ---: | :--- |
+| 1 | HLA-A*30:01 | GSRAHSSHL | 0.504616 | 360 | 0.295448 | 0.636 | `<= WB` |
+| 2 | HLA-A*30:01 | LAKTCPVQL | 0.487551 | 136 | 0.023778 | 7.194 | |
+| 3 | HLA-A*30:01 | NRRPILTII | 0.450588 | 246 | 0.018851 | 8.325 | |
+| 4 | HLA-A*30:01 | MNRRPILTI | 0.447353 | 245 | 0.213755 | 1.019 | `<= WB` |
+| 5 | HLA-A*30:01 | GTRVRAMAI | 0.436219 | 153 | 0.450219 | 0.272 | `<= SB` |
+| 6 | HLA-A*30:01 | MFRELNEAL | 0.426334 | 339 | 0.063996 | 3.422 | |
+| 7 | HLA-A*30:01 | DRRTEEENL | 0.417173 | 280 | 0.000496 | 45.383 | |
+
+*Summary: Number of strong binders: 1 (`<= SB`) | Number of weak binders: 2 (`<= WB`) | Number of peptides: 7*
+
+![NetMHCpan TP53 HLA-A*30:01 Prediction Output](images/tp53_hla_a3001_predictions.png)
+
+
 
 **Table 02: Peptides from EGFR for HLA-A30*1.**
 
