@@ -25,3 +25,29 @@ In the context of personalized oncotherapy, the methodological development has m
 ### Materials:
 1. HLA-B18*1 antigen for lung cancer
 2. HLA-A30*1 antigen for lung cancer
+   **Table 01: Used hydrophobicity value of amino acids.**
+
+| Hydrophobicity | AminoacidL |
+| ---: | :--- |
+| 0.81 | F |
+| 1.00 | I |
+| 0.97 | V |
+| 0.36 | Y |
+| 0.71 | M |
+| 0.40 | W |
+| 0.78 | C |
+| 0.41 | S |
+| 0.11 | N |
+| 0.11 | Q |
+| 0.46 | G |
+| 0.92 | L |
+| 0.42 | T |
+| 0.14 | H |
+| 0.70 | A |
+| 0.00 | R |
+| 0.11 | E |
+| 0.32 | P |
+| 0.11 | D |
+| 0.07 | K |
+
+### Results:
