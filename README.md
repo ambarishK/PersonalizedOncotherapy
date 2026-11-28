@@ -54,3 +54,20 @@ In the context of personalized oncotherapy, the methodological development has m
 **Table 01: Used hydrophobicity value of amino acids.**
 
 ### Results:
+
+#### HLA-A30*1: 
+
+Class1 DT model 1: 
+
+Position 3<=0.09 R K 
+
+Position2>0.34 F I V Y M W C S G L T A 
+
+
+Class1 DT model 2: 
+
+Position 3<=0.09 RK 
+
+Position9>0.865 I V L 
+
+Predicted peptides corresponding the position specificity inferred by model 2: 
