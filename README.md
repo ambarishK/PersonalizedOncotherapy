@@ -57,6 +57,8 @@ In the context of personalized oncotherapy, the methodological development has m
 
 #### HLA-A30*1: 
 
+![DT model](images/diagram.png)
+
 Class1 DT model 1: 
 
 Position 3<=0.09 R K 
