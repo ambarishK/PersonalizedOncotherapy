@@ -361,6 +361,48 @@ Table : Predicted HLA-B18*01 specific antigenic 9-mer peptides along the length 
 ![NetMHCpan HLA-B*18:01 Prediction Output](images/hla_b1801_predictions.png)
 
 
+
+### NetMHCpan Prediction Results (`HLA-A*30:01`)
+
+| Pos | MHC | Peptide | Score_EL | %Rank_EL | BindLevel |
+| :---: | :--- | :--- | ---: | ---: | :--- |
+| 1 | HLA-A*30:01 | DPPPPKPPK | 0.010092 | 12.172 | |
+| 2 | HLA-A*30:01 | DPPPPPPSK | 0.009861 | 12.335 | |
+| 3 | HLA-A*30:01 | DPPPPPSPK | 0.008299 | 13.550 | |
+| 4 | HLA-A*30:01 | DPPPPSPPK | 0.010242 | 12.067 | |
+| 5 | HLA-A*30:01 | DPPPPPPPK | 0.010303 | 12.023 | |
+| 6 | HLA-A*30:01 | TPPPPKPPK | 0.050480 | 4.105 | |
+| 7 | HLA-A*30:01 | TPPPPPPSK | 0.061406 | 3.528 | |
+| 8 | HLA-A*30:01 | TPPPPPSPK | 0.048927 | 4.217 | |
+| 9 | HLA-A*30:01 | TPPPPSPPK | 0.046827 | 4.369 | |
+| 10 | HLA-A*30:01 | TPPPPPPPK | 0.054505 | 3.872 | |
+| 11 | HLA-A*30:01 | HPPPPKPPK | 0.063420 | 3.444 | |
+| 12 | HLA-A*30:01 | HPPPPPPSK | 0.078458 | 2.899 | `<= WB` |
+| 13 | HLA-A*30:01 | HPPPPPSPK | 0.059492 | 3.624 | |
+| 14 | HLA-A*30:01 | HPPPPSPPK | 0.059178 | 3.639 | |
+| 15 | HLA-A*30:01 | HPPPPPPPK | 0.071642 | 3.125 | |
+| 16 | HLA-A*30:01 | QPPPPKPPK | 0.038982 | 5.012 | |
+| 17 | HLA-A*30:01 | QPPPPPPSK | 0.044603 | 4.535 | |
+| 18 | HLA-A*30:01 | QPPPPPSPK | 0.033073 | 5.671 | |
+| 19 | HLA-A*30:01 | QPPPPSPPK | 0.033103 | 5.667 | |
+| 20 | HLA-A*30:01 | QPPPPPPPK | 0.039129 | 4.997 | |
+| 21 | HLA-A*30:01 | MPPPPKPPK | 0.070353 | 3.175 | |
+| 22 | HLA-A*30:01 | MPPPPPPSK | 0.077179 | 2.935 | `<= WB` |
+| 23 | HLA-A*30:01 | MPPPPPSPK | 0.058110 | 3.692 | |
+| 24 | HLA-A*30:01 | MPPPPSPPK | 0.058086 | 3.693 | |
+| 25 | HLA-A*30:01 | MPPPPPPPK | 0.074028 | 3.032 | |
+
+*Summary: Number of strong binders: 0 | Number of weak binders: 2 | Number of peptides: 25*
+
+![NetMHCpan HLA-A*30:01 Prediction Output](images/hla_a3001_predictions.png)
+
+
+
+
+
+
+
+
 The DT model produces lots of FP results for antigenic peptides. In the design of computational study the HMM model augments the DT model and mitigates false results. The current study design first order HMM model which accounts for the transition of amino acids given the occurrence of amino acids. Thus, transition matrix for antigen peptides follows first order markov rule and counts the occurence of amino acids given the presence of amino acids at previous position. Thus amino acids are considered as hidden states and their transition is counted across the entire antigen dataset to build transition matrix. 
 
 The DT model provides decision boundary which infers the positional conservation of amino acids. Each distinct position is the observed state in the HMM computational model.   The probability of hidden state to emit the observed state is computed to build emission probability matrix.  
